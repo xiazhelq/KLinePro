@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.log
+*.json
+node_modules/
+
+# 测试截图/调试脚本：只保留 README 用的一张
+*.png
+!screenshot.png
+shot*.js
+test_*.js
+make_test_images.ps1
+
+# 本机启动器（含本机路径/代理设置）
+KLinePro.bat
